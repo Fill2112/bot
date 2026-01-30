@@ -1,0 +1,102 @@
+{
+  "btn_profile": "👤 Profile",
+  "btn_trading": "📈 Trading",
+  "btn_back": "↩️ Back",
+  "btn_settings": "⚙️ Settings",
+  "btn_referral": "👥 Referral Program",
+  "btn_feedback": "💬 Feedback",
+  "btn_language": "🌐 Language",
+  "btn_change_nick": "✏️ Change Nik",
+  
+  "btn_notifications": "🔔 Notifications",
+  "btn_ref_list": "📋 Referral List",
+  "btn_wallet": "👛 Wallet",
+  "btn_conditions_faq": "📄 Terms / FAQ",
+
+  "btn_demo": "🎮 Demo Mode",
+  "btn_demo_panel": "🛠 Trading Panel",
+  "btn_demo_stats": "📊 Statistics",
+  
+  "btn_demo_connect": "➕ Connect Capital.com",
+  "btn_demo_new_order": "📝 New Order",
+  "btn_demo_positions": "💼 Positions",
+  "btn_demo_settings": "⚙️ API Settings",
+
+  "lang_ru": "🇷🇺 Русский",
+  "lang_en": "🇺🇸 English",
+  "lang_ua": "🇺🇦 Українська",
+  
+  "start_welcome": "👋 Hello, <b>#{nickname}</b>! Registration successful.",
+  "start_back": "🤝 Welcome back, <b>#{nickname}</b>!",
+  "main_menu": "🏠 Main Menu",
+  
+  "profile_title": "👤 <b>Profile</b>",
+  "settings_title": "⚙️ <b>Settings</b>",
+  "trading_title": "📈 <b>Trading Terminal</b>\n\nActive deals and tools will be here.",
+  
+  "demo_title": "🎮 <b>Demo Mode</b>\n\nHere you can practice trading without risk.",
+  "demo_panel_title": "🛠 <b>Trading Panel (Demo)</b>\n\nConfigure your demo strategy here.",
+  "demo_stats_title": "📊 <b>Statistics (Demo)</b>\n\nYour training results.",
+  
+  "demo_no_keys_text": "🎮 <b>Demo Mode</b>\n\nTo trade, you need to connect your <b>Capital.com</b> Demo account.\n\nWe use the official API. Your keys are stored encrypted.",
+  "demo_connect_ask_login": "1️⃣ <b>Enter Login (Email)</b>\n\nEnter the Email you use to log in to Capital.com",
+  "demo_connect_ask_password": "2️⃣ <b>Enter Password</b>\n\nYour Capital.com account password.\n<i>Message will be deleted immediately after entry.</i>",
+  "demo_connect_ask_key": "3️⃣ <b>Enter API Key</b>\n\nYou can create it in: <i>Settings -> API Keys</i>.\n<i>Message will be deleted.</i>",
+  "demo_connecting_wait": "Checking Capital.com connection...",
+  "demo_connect_success": "✅ <b>Success!</b> Account connected.",
+  "demo_connect_fail": "❌ <b>Connection Error!</b> Check login, password, and key.",
+  "demo_loading_data": "Loading exchange data...",
+  "demo_auth_error_saved": "Failed to login with saved keys. They might be expired. Please reconnect.",
+  "demo_dashboard_title": "Trading Terminal",
+  "demo_stats_header": "Current Statistics",
+  
+  "language_title": "🌐 <b>Language Settings</b>\n\nCurrent language: <b>{named_lang}</b>\n\nChoose a language below:",
+  
+  "referral_title": "👥 <b>Referral Program</b>\n\nInvite friends and earn bonuses!",
+  
+  "feedback_title": "🆘 <b>Support Service</b>",
+  "feedback_in_dev": "🛠 <b>Under Development</b>\n\nWe are working on this feature. A support contact form will appear here soon.",
+  "feedback_sent": "✅ Message sent! Wait for reply.",
+  
+  "label_id": "ID:",
+  "label_nik": "Nik:",
+  "label_username": "Name:",
+  "label_reg": "Registration:",
+  "no_username": "Not set",
+  "lang_selected": "✅ Language changed to: {named_lang}",
+
+  "ask_confirm_change": "Do you really want to switch language to {target_lang}?",
+  "btn_confirm": "Confirm",
+  "btn_cancel": "Cancel",
+  "lang_changed_success": "Language successfully changed to {named_lang}!",
+
+  "ask_nickname": "👤 <b>Create your callsign (nickname)</b>\n\nAllowed: Letters, numbers, and «_».\nMax 10 characters.\n\n<i>Example: Shadow_1, Trader007</i>",
+  "nick_invalid_format": "⚠️ <b>Invalid format!</b>\nUse only English letters and numbers. No spaces. Length 3-10 chars.",
+  "nick_taken": "⛔️ Callsign <b>#{nickname}</b> is already taken.\nTry another one.",
+  "nick_confirm_ask": "Your callsign: <b>#{nickname}</b>\n\nConfirm?",
+  "nick_btn_confirm": "✅ Confirm",
+  "nick_btn_retry": "✏️ Change",
+  "nick_success": "✅ Registration complete! Welcome, <b>#{nickname}</b>.",
+
+  "nick_info_title": "👤 <b>Your Callsign</b>\n\n╔ <b>Nik:</b> #{nickname}\n╚ <b>Updated:</b> {date}\n\n⚠️ <i>You can change nickname once in 31 days.</i>",
+  "btn_change_nick_action": "🔄 Change Now",
+  "nick_cooldown_error": "⏳ <b>Error!</b>\n\nYou changed your nickname recently.\nNext change available in: <b>{days} days.</b>",
+  "nick_change_ask": "✍️ <b>Enter new Nik</b>\n\nAllowed: letters, numbers, «_».\nLength 3-10 chars.",
+  "nick_change_confirm": "Do you want to change Nik to <b>#{nickname}</b>?\n\n⚠️ <i>Next change only after 31 days!</i>",
+  "nick_change_success": "✅ Nik successfully changed to <b>#{nickname}</b>",
+
+  "referral_stats_title": "👥 <b>Referral Program</b>\n\n╔ <b>Partners:</b> {count}\n╠ <b>Total Earned:</b> {total} USDT\n╠ <b>Available:</b> {balance} USDT\n╚ <b>Rank:</b> {rank}\n\n🔗 <b>Your Invite Link:</b>\n<code>{link}</code>",
+  
+  "wallet_info": "👛 <b>Your Wallet</b>\n\nAvailable to withdraw: <b>{balance} USDT</b>",
+  "ref_list_empty": "📋 <b>Referral List</b>\n\nYou have no partners yet.",
+  "ref_list_title": "📋 <b>Your referrals</b>",
+  "conditions_faq_text": "📄 <b>Terms & FAQ</b>\n\n1. Invite friends.\n2. Earn % fees.\n3. Withdraw profits.",
+  "ref_slot_empty": "— Empty —",
+  "ref_list_header_msg": "📋 <b>Your Partners List</b>\nUse navigation below:",
+
+  "notif_title": "🔔 <b>Notification Settings</b>\n\nStatus: {status}\n\n<i>If disabled, messages will arrive silently.</i>",
+  "notif_on": "✅ Enabled (Sound ON)",
+  "notif_off": "🔕 Silent (Sound OFF)",
+  "btn_toggle_on": "🔔 Enable Sound",
+  "btn_toggle_off": "🔕 Disable Sound"
+}

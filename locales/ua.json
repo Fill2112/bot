@@ -1,0 +1,102 @@
+{
+  "btn_profile": "👤 Профіль",
+  "btn_trading": "📈 Trading",
+  "btn_back": "↩️ Назад",
+  "btn_settings": "⚙️ Налаштування",
+  "btn_referral": "👥 Реферальна програма",
+  "btn_feedback": "💬 Зворотній зв'язок",
+  "btn_language": "🌐 Мова",
+  "btn_change_nick": "✏️ Змінити Nik",
+  
+  "btn_notifications": "🔔 Сповіщення",
+  "btn_ref_list": "📋 Список рефералів",
+  "btn_wallet": "👛 Гаманець",
+  "btn_conditions_faq": "📄 Умови / FAQ",
+
+  "btn_demo": "🎮 Демо Режим",
+  "btn_demo_panel": "🛠 Торгова панель",
+  "btn_demo_stats": "📊 Статистика",
+  
+  "btn_demo_connect": "➕ Підключити Capital.com",
+  "btn_demo_new_order": "📝 Нова угода",
+  "btn_demo_positions": "💼 Позиції",
+  "btn_demo_settings": "⚙️ Налаштування API",
+
+  "lang_ru": "🇷🇺 Русский",
+  "lang_en": "🇺🇸 English",
+  "lang_ua": "🇺🇦 Українська",
+  
+  "start_welcome": "👋 Привіт, <b>#{nickname}</b>! Реєстрація успішна.",
+  "start_back": "🤝 З поверненням, <b>#{nickname}</b>!",
+  "main_menu": "🏠 Головне меню",
+  
+  "profile_title": "👤 <b>Профіль</b>",
+  "settings_title": "⚙️ <b>Налаштування</b>",
+  "trading_title": "📈 <b>Trading Terminal</b>\n\nТут будуть активні угоди та інструменти.",
+  
+  "demo_title": "🎮 <b>Демо Режим</b>\n\nТут ви можете тренуватися без ризику.",
+  "demo_panel_title": "🛠 <b>Торгова панель (Демо)</b>\n\nТут будуть налаштування вашої стратегії.",
+  "demo_stats_title": "📊 <b>Статистика (Демо)</b>\n\nВаші результати тренувань.",
+  
+  "demo_no_keys_text": "🎮 <b>Демо Режим</b>\n\nДля торгівлі вам потрібно підключити ваш Демо-аккаунт <b>Capital.com</b>.\n\nМи використовуємо офіційний API. Ваші ключі зберігаються в зашифрованому вигляді.",
+  "demo_connect_ask_login": "1️⃣ <b>Введіть Логін (Email)</b>\n\nВкажіть Email, який ви використовуєте для входу в Capital.com",
+  "demo_connect_ask_password": "2️⃣ <b>Введіть Пароль</b>\n\nПароль від вашого аккаунту Capital.com.\n<i>Повідомлення буде видалено відразу після введення.</i>",
+  "demo_connect_ask_key": "3️⃣ <b>Введіть API Key</b>\n\nЙого можна створити в налаштуваннях: <i>Settings -> API Keys</i>.\n<i>Повідомлення буде видалено.</i>",
+  "demo_connecting_wait": "Перевіряємо підключення до Capital.com...",
+  "demo_connect_success": "✅ <b>Успішно!</b> Аккаунт підключено.",
+  "demo_connect_fail": "❌ <b>Помилка підключення!</b> Перевірте логін, пароль та ключ.",
+  "demo_loading_data": "Завантажуємо дані з біржі...",
+  "demo_auth_error_saved": "Не вдалося увійти зі збереженими ключами. Можливо, вони застаріли. Підключіть заново.",
+  "demo_dashboard_title": "Торговий Термінал",
+  "demo_stats_header": "Поточна статистика",
+  
+  "language_title": "🌐 <b>Налаштування мови</b>\n\nПоточна мова: <b>{named_lang}</b>\n\nОберіть мову зі списку нижче:",
+  
+  "referral_title": "👥 <b>Реферальна програма</b>\n\nЗапрошуйте друзів та отримуйте бонуси!",
+  
+  "feedback_title": "🆘 <b>Служба підтримки</b>",
+  "feedback_in_dev": "🛠 <b>Розділ у розробці</b>\n\nМи працюємо над цим функціоналом. Скоро тут з'явиться форма зв'язку з підтримкою.",
+  "feedback_sent": "✅ Ваше повідомлення надіслано! Чекайте на відповідь.",
+  
+  "label_id": "ID:",
+  "label_nik": "Nik:",
+  "label_username": "Name:",
+  "label_reg": "Реєстрація:",
+  "no_username": "Не вказано",
+  "lang_selected": "✅ Мову змінено на: {named_lang}",
+
+  "ask_confirm_change": "Ви точно бажаєте змінити мову на {target_lang}?",
+  "btn_confirm": "Підтвердити",
+  "btn_cancel": "Скасувати",
+  "lang_changed_success": "Мову успішно змінено на {named_lang}!",
+
+  "ask_nickname": "👤 <b>Придумайте позивний (нікнейм)</b>\n\nДозволені: латинські літери, цифри та «_».\nМаксимум 10 символів.\n\n<i>Приклад: Shadow_1, Trader007</i>",
+  "nick_invalid_format": "⚠️ <b>Невірний формат!</b>\nВикористовуйте тільки англійські літери та цифри. Без пробілів. Довжина 3-10 символів.",
+  "nick_taken": "⛔️ Позивний <b>#{nickname}</b> вже зайнятий іншим трейдером.\nПридумайте інший.",
+  "nick_confirm_ask": "Ваш позивний: <b>#{nickname}</b>\n\nПідтверджуємо?",
+  "nick_btn_confirm": "✅ Підтвердити",
+  "nick_btn_retry": "✏️ Змінити",
+  "nick_success": "✅ Реєстрація завершена! Ласкаво просимо, <b>#{nickname}</b>.",
+
+  "nick_info_title": "👤 <b>Ваш позивний</b>\n\n╔ <b>Nik:</b> #{nickname}\n╚ <b>Оновлено:</b> {date}\n\n⚠️ <i>Змінювати нік можно раз на 31 день.</i>",
+  "btn_change_nick_action": "🔄 Змінити зараз",
+  "nick_cooldown_error": "⏳ <b>Помилка!</b>\n\nВи нещодавно змінювали нік.\nНаступна зміна буде доступна через: <b>{days} дн.</b>",
+  "nick_change_ask": "✍️ <b>Введіть новий Nik</b>\n\nДозволені: літери, цифри, «_».\nДовжина 3-10 символов.",
+  "nick_change_confirm": "Ви хочете змінити нік на <b>#{nickname}</b>?\n\n⚠️ <i>Наступна зміна тільки через 31 день!</i>",
+  "nick_change_success": "✅ Nik успішно змінено на <b>#{nickname}</b>",
+
+  "referral_stats_title": "👥 <b>Реферальна програма</b>\n\n╔ <b>Партнери:</b> {count}\n╠ <b>Зароблено:</b> {total} USDT\n╠ <b>Доступно:</b> {balance} USDT\n╚ <b>Ранг:</b> {rank}\n\n🔗 <b>Ваше запрошувальне посилання:</b>\n<code>{link}</code>",
+  
+  "wallet_info": "👛 <b>Ваш Гаманець</b>\n\nДоступно для виведення: <b>{balance} USDT</b>",
+  "ref_list_empty": "📋 <b>Список рефералів</b>\n\nУ вас поки що немає партнерів.",
+  "ref_list_title": "📋 <b>Ваші реферали</b>",
+  "conditions_faq_text": "📄 <b>Умови та FAQ</b>\n\n1. Запрошуйте друзів.\n2. Отримуйте % від комісій.\n3. Виводьте прибуток.",
+  "ref_slot_empty": "— Пусто —",
+  "ref_list_header_msg": "📋 <b>Список ваших партнеров</b>\nВикористовуйте навігацію нижче:",
+
+  "notif_title": "🔔 <b>Налаштування сповіщень</b>\n\nСтатус: {status}\n\n<i>Якщо вимкнути звук, повідомлення приходитимуть тихо.</i>",
+  "notif_on": "✅ Увімкнено (зі звуком)",
+  "notif_off": "🔕 Без звуку (тихо)",
+  "btn_toggle_on": "🔔 Увімкнути звук",
+  "btn_toggle_off": "🔕 Вимкнути звук"
+}
